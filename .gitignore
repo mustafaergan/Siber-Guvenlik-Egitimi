@@ -7,3 +7,13 @@
 /build
 /captures
 .externalNativeBuild
+
+# Ek kurallar
+.idea/
+build/
+*.apk
+*.aab
+*.log
+.env
+.vscode/
+Thumbs.db
